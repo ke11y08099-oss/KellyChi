@@ -1223,3 +1223,150 @@ a:focus-visible .roll > span {
     font-size: 35px;
   }
 }
+
+/* ===== FINAL CAMPAIGN REFINEMENTS ===== */
+
+.campaign-page .campaign-section,
+.campaign-page .campaign-metrics {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.campaign-page .campaign-section p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.campaign-page p.campaign-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.campaign-page p.campaign-subtitle {
+  font-size: 16px;
+}
+
+.campaign-page p.concept-tagline {
+  font-size: clamp(24px, 3vw, 40px);
+  line-height: 1.3;
+}
+
+.campaign-page .campaign-title {
+  font-size: clamp(48px, 12vw, 180px);
+}
+
+.campaign-page .campaign-hero {
+  padding-top: 20px;
+}
+
+.campaign-page .campaign-split > div,
+.campaign-page .strategy-item {
+  min-width: 0;
+}
+
+.campaign-page .campaign-concept {
+  padding: clamp(35px, 7vw, 100px);
+}
+
+.campaign-page .concept-description {
+  max-width: 750px;
+  margin-bottom: 0;
+}
+
+.campaign-page .campaign-results {
+  padding: clamp(35px, 7vw, 100px);
+}
+
+.campaign-page .campaign-results p {
+  max-width: 850px;
+}
+
+.campaign-page .campaign-results .campaign-metrics {
+  max-width: none;
+}
+
+.campaign-page .gallery-3 {
+  gap: 15px;
+}
+
+.campaign-page .gallery-3 img {
+  border: none;
+  border-radius: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.campaign-page .feature-video {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+  .campaign-page.page-content {
+    padding-top: 40px;
+  }
+
+  .campaign-page .campaign-title {
+    font-size: clamp(48px, 13vw, 90px);
+  }
+
+  .campaign-page .campaign-section {
+    padding: 45px 0;
+  }
+
+  .campaign-page .campaign-section p {
+    font-size: 14px;
+  }
+
+  .campaign-page p.campaign-eyebrow {
+    font-size: 10px;
+  }
+
+  .campaign-page .campaign-split,
+  .campaign-page .strategy-grid,
+  .campaign-page .campaign-pillars {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .campaign-page .campaign-palette {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .campaign-page .campaign-metrics {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .campaign-page .metric-number {
+    font-size: 48px;
+  }
+
+  .campaign-page .metric-label {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .campaign-page .campaign-concept,
+  .campaign-page .campaign-results {
+    padding: 35px 20px;
+  }
+
+  .campaign-page .gallery-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .campaign-page .campaign-skills {
+    gap: 8px;
+  }
+}
+
