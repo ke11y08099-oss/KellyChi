@@ -863,3 +863,363 @@ a:focus-visible .roll > span {
   background: #000;
   margin: 20px 0;
 }
+
+/* ========================================
+   MIDWEST NICHE CAMPAIGN CASE STUDY
+======================================== */
+
+.campaign-page {
+  --campaign-red: #A52B26;
+  --campaign-cream: #F2EFE8;
+  --campaign-dark: #202020;
+}
+
+/* Typography */
+
+.campaign-page .campaign-eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.campaign-page .campaign-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(70px, 12vw, 180px);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -1px;
+  margin: 15px 0;
+}
+
+.campaign-page .campaign-subtitle {
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-bottom: 35px;
+}
+
+.campaign-page .campaign-section h2,
+.campaign-page .campaign-results h2 {
+  font-family: 'Noto Serif Display', serif;
+  font-size: clamp(32px, 4vw, 56px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0 0 30px;
+}
+
+.campaign-page h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.campaign-page p,
+.campaign-page li {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Campaign sections */
+
+.campaign-page .campaign-hero {
+  padding: 50px 0 0;
+}
+
+.campaign-page .campaign-section {
+  padding: 75px 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.campaign-page .campaign-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.campaign-page .campaign-details {
+  margin-top: 35px;
+}
+
+.campaign-page .campaign-details h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 25px 0 5px;
+}
+
+.campaign-page .campaign-details p {
+  margin-top: 0;
+}
+
+/* Performance metrics */
+
+.campaign-page .campaign-metrics {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 45px 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.campaign-page .metric {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.campaign-page .metric-number {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(48px, 7vw, 100px);
+  line-height: 1;
+  font-weight: 400;
+}
+
+.campaign-page .metric-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 12px;
+}
+
+/* Strategy */
+
+.campaign-page .strategy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 60px;
+  margin: 35px 0;
+}
+
+.campaign-page .strategy-item {
+  border-top: 1px solid rgba(128, 128, 128, 0.35);
+  padding-top: 20px;
+}
+
+.campaign-page .campaign-objectives {
+  margin-top: 45px;
+}
+
+.campaign-page .campaign-objectives ul {
+  padding-left: 18px;
+}
+
+.campaign-page .campaign-objectives li {
+  margin-bottom: 8px;
+}
+
+/* Creative concept */
+
+.campaign-page .campaign-concept {
+  background: var(--campaign-red);
+  color: var(--campaign-cream);
+  padding: 65px 45px;
+  margin: 50px 0 0;
+}
+
+.campaign-page .campaign-concept h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(55px, 9vw, 125px);
+  font-weight: 400;
+  line-height: 0.95;
+  margin: 20px 0;
+  color: inherit;
+}
+
+.campaign-page .concept-tagline {
+  font-family: 'Noto Serif Display', serif;
+  font-size: clamp(22px, 3vw, 36px);
+  margin: 15px 0 25px;
+}
+
+.campaign-page .concept-description {
+  max-width: 750px;
+  margin-bottom: 40px;
+}
+
+/* Messaging pillars */
+
+.campaign-page .campaign-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 45px;
+}
+
+.campaign-page .campaign-pillars > div {
+  border-top: 1px solid rgba(128, 128, 128, 0.35);
+  padding-top: 20px;
+}
+
+.campaign-page .campaign-pillars span {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+  color: var(--campaign-red);
+}
+
+/* Photography */
+
+.campaign-page .campaign-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 35px;
+  align-items: start;
+}
+
+.campaign-page .campaign-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.campaign-page .feature-image,
+.campaign-page .feature-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+
+.campaign-page .gallery {
+  margin: 40px 0;
+}
+
+/* Color palette */
+
+.campaign-page .campaign-palette {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 40px 0;
+}
+
+.campaign-page .swatch > div {
+  height: 100px;
+}
+
+.campaign-page .swatch span {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 10px;
+}
+
+/* Campaign process */
+
+.campaign-page .process-step {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 30px;
+  padding: 25px 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.campaign-page .process-step > span {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  color: var(--campaign-red);
+}
+
+.campaign-page .process-step h3 {
+  margin-top: 5px;
+}
+
+.campaign-page .process-step p {
+  margin-bottom: 0;
+}
+
+/* Campaign results */
+
+.campaign-page .campaign-results {
+  background: var(--campaign-dark);
+  color: var(--campaign-cream);
+  padding: 60px 45px;
+  margin: 50px 0 0;
+}
+
+.campaign-page .campaign-results h2 {
+  color: inherit;
+}
+
+.campaign-page .campaign-results .campaign-metrics {
+  border: none;
+  padding: 25px 0;
+}
+
+/* Skills */
+
+.campaign-page .campaign-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.campaign-page .campaign-skills span {
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  padding: 9px 14px;
+  font-size: 11px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+  .campaign-page .campaign-section {
+    padding: 45px 0;
+  }
+
+  .campaign-page .campaign-split,
+  .campaign-page .strategy-grid,
+  .campaign-page .campaign-pillars {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .campaign-page .campaign-metrics {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .campaign-page .metric {
+    min-width: 120px;
+  }
+
+  .campaign-page .metric-label {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .campaign-page .campaign-concept,
+  .campaign-page .campaign-results {
+    padding: 35px 20px;
+  }
+
+  .campaign-page .campaign-gallery {
+    gap: 8px;
+  }
+
+  .campaign-page .swatch > div {
+    height: 55px;
+  }
+
+  .campaign-page .swatch span {
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+
+  .campaign-page .process-step {
+    grid-template-columns: 40px 1fr;
+    gap: 15px;
+  }
+
+  .campaign-page .process-step > span {
+    font-size: 35px;
+  }
+}
